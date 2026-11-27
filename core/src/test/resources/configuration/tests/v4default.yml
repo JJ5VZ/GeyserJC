@@ -51,7 +51,7 @@ motd:
   ping-passthrough-interval: 3
 
 gameplay:
-  server-name: Kuraklık
+  server-name: GeyserJC
   cooldown-type: crosshair
   command-suggestions: true
   show-coordinates: true
